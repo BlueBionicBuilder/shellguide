@@ -1,0 +1,14 @@
+{
+  "name": "shellguide",
+  "version": "2.0.0",
+  "description": "An offline Linux command finder with plain-English task search and a category tree.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node tests/search.mjs && node tests/release.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

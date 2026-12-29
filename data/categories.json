@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Files & folders",
+    "icon": "folder",
+    "topics": [
+      "Navigation",
+      "Create & organize",
+      "Search & locate",
+      "Remove & recover",
+      "Archives & storage",
+      "Other file tools"
+    ]
+  },
+  {
+    "name": "Text & editing",
+    "icon": "file-text",
+    "topics": [
+      "Read files",
+      "Search & filter",
+      "Editors",
+      "Text processing"
+    ]
+  },
+  {
+    "name": "System & hardware",
+    "icon": "monitor",
+    "topics": [
+      "System info",
+      "Disks & devices",
+      "Services & logs",
+      "Hardware"
+    ]
+  },
+  {
+    "name": "Processes & jobs",
+    "icon": "activity",
+    "topics": [
+      "Monitor",
+      "Manage jobs",
+      "Scheduling"
+    ]
+  },
+  {
+    "name": "Networking",
+    "icon": "globe",
+    "topics": [
+      "Connections",
+      "Test & diagnose",
+      "Remote access",
+      "Web & downloads"
+    ]
+  },
+  {
+    "name": "Users & permissions",
+    "icon": "users",
+    "topics": [
+      "Accounts",
+      "Access & ownership",
+      "Privacy & integrity"
+    ]
+  },
+  {
+    "name": "Packages",
+    "icon": "package",
+    "topics": [
+      "Debian & Ubuntu",
+      "Fedora & Red Hat",
+      "Arch Linux",
+      "Other managers"
+    ]
+  },
+  {
+    "name": "Shell & terminal",
+    "icon": "terminal",
+    "topics": [
+      "Help & history",
+      "Shell basics",
+      "Terminal sessions"
+    ]
+  },
+  {
+    "name": "Development",
+    "icon": "code-xml",
+    "topics": [
+      "Version control",
+      "Build & code",
+      "Containers",
+      "Cloud & data"
+    ]
+  },
+  {
+    "name": "Media & desktop",
+    "icon": "image",
+    "topics": [
+      "Images",
+      "Audio & video",
+      "Desktop"
+    ]
+  },
+  {
+    "name": "More tools",
+    "icon": "blocks",
+    "topics": [
+      "A – D and numbers",
+      "E – F",
+      "G – J",
+      "K – N",
+      "O – P",
+      "Q – S",
+      "T",
+      "U – Z"
+    ]
+  }
+]

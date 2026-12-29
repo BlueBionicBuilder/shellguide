@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- Shellguide. Original application code licensed under MIT. See How to use for full credits. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Find Linux commands by task, browse categories, and review practical examples. Shellguide works offline in your browser."
+    />
+    <title>Shellguide · Linux command explorer</title>
+    <style>
+      /* STYLES */
+    </style>
+  </head>
+  <body>
+    <div id="shade" hidden></div>
+    <aside id="browse" aria-label="Commands and categories">
+      <button class="logo" onclick="go(-1)"><i data-i="terminal"></i>Shellguide</button>
+      <nav class="nav"></nav>
+      <footer>
+        <button onclick="about()"><span data-i="circle-help"></span>How to use</button
+        ><button onclick="downloadApp()">
+          <span data-i="download"></span>Download offline app
+        </button>
+      </footer>
+    </aside>
+    <main>
+      <div class="mobile">
+        <button
+          onclick="menu(true)"
+          aria-controls="browse"
+          aria-expanded="false"
+          aria-label="Open categories"
+          data-i="menu"
+        ></button
+        >Shellguide<button
+          class="end"
+          onclick="go(-2)"
+          aria-label="Saved"
+          data-i="bookmark"
+        ></button>
+      </div>
+      <section class="hero">
+        <canvas width="236" height="132" aria-hidden="true"></canvas>
+        <h1>Linux commands</h1>
+        <p>Find a command by name or describe what you want to do.</p>
+        <div class="search">
+          <span data-i="search"></span
+          ><input
+            id="q"
+            aria-label="Search commands or tasks"
+            placeholder="Search tasks, commands or examples…"
+            autocomplete="off"
+          /><kbd>/</kbd><button hidden id="clearQ" aria-label="Clear search" data-i="x"></button>
+        </div>
+        <div class="tries">
+          Try <button>list files</button><button>check disk space</button
+          ><button>find my IP</button>
+        </div>
+      </section>
+      <div id="scope" hidden></div>
+      <div class="bar">
+        <h2 id="title"></h2>
+        <span id="count" class="muted" aria-live="polite"></span>
+        <div class="end"></div>
+        <select id="sort" aria-label="Sort results">
+          <option>Essentials first</option>
+          <option>A to Z</option>
+          <option>Z to A</option>
+        </select>
+        <div class="switch">
+          <button data-i="layout-grid" aria-label="Grid view" class="on"></button
+          ><button data-i="list" aria-label="List view"></button>
+        </div>
+      </div>
+      <div id="feedback" hidden></div>
+      <div id="cards"></div>
+      <button class="more" hidden>Show more</button>
+    </main>
+    <dialog aria-labelledby="detailsTitle"></dialog>
+    <div id="toast" hidden role="status"></div>
+
+    <!-- APP -->
+  </body>
+</html>
